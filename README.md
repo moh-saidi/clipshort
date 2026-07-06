@@ -1,4 +1,7 @@
 # Viral Shorts Clipper
+<img width="1644" height="925" alt="image" src="https://github.com/user-attachments/assets/33eaa500-ee7c-4876-9733-eb0f7d41569c" />
+
+
 
 Paste a YouTube link and get viral-ready 9:16 clips with burned subtitles. No GPU needed — uses YouTube captions by default, Whisper only runs as fallback.
 
